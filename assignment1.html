@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>My Webpage</title>
+  <title>ShopSmart - Online Store</title>
   <style>
     * {
       box-sizing: border-box;
@@ -69,6 +69,7 @@
 
     .sidebar h3 {
       margin-bottom: 10px;
+      color: #2c3e50;
     }
 
     .sidebar p {
@@ -92,11 +93,18 @@
       border-radius: 6px;
       padding: 12px;
       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     }
 
     .box h3 {
       margin-bottom: 10px;
       font-size: 18px;
+      color: #2c3e50;
     }
 
     .box img {
@@ -109,6 +117,40 @@
       font-size: 14px;
       color: #555;
       line-height: 1.5;
+      margin-bottom: 10px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 8px 14px;
+      border: none;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn.buy {
+      background-color: #27ae60;
+      color: white;
+    }
+
+    .btn.buy:hover {
+      background-color: #219150;
+    }
+
+    .btn.more {
+      background-color: #2980b9;
+      color: white;
+    }
+
+    .btn.more:hover {
+      background-color: #20699e;
     }
 
     footer {
@@ -138,7 +180,7 @@
 <body>
 
   <header>
-    <div class="logo">WebStudio</div>
+    <div class="logo">ShopSmart</div>
     <div class="social">
       <a href="#">🌐</a>
       <a href="#">🐦</a>
@@ -148,40 +190,54 @@
 
   <nav>
     <a href="#">Home</a>
-    <a href="#">About</a>
-    <a href="#">Services</a>
+    <a href="#">Products</a>
+    <a href="#">Deals</a>
     <a href="#">Contact</a>
   </nav>
 
   <div class="container">
     <aside class="sidebar">
-      <h3>Updates</h3>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla convallis lorem nec ante viverra, vitae dictum purus lacinia.</p>
+      <h3>Promotions</h3>
+      <p>🎉 Get 20% off your first purchase!<br><br>
+      🚚 Free delivery for orders over $50!<br><br>
+      💳 Secure payment options available.</p>
     </aside>
 
     <main class="main">
       <div class="box">
-        <h3>Creative Design</h3>
-        <img src="https://99designs-blog.imgix.net/blog/wp-content/uploads/2022/04/f-e1649635721748.jpeg?auto=format&q=60&fit=max&w=930" alt="Design Image" />
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc a turpis id eros blandit feugiat.</p>
+        <h3>Wireless Headphones</h3>
+        <img src="https://images.unsplash.com/photo-1585386959984-a415522c35de?auto=format&fit=crop&w=800&q=60" alt="Headphones" />
+        <p>Experience crystal-clear sound and deep bass with our latest wireless headphones.</p>
+        <div class="btn-group">
+          <a href="#" class="btn buy">Buy Now</a>
+          <a href="#" class="btn more">Learn More</a>
+        </div>
       </div>
 
       <div class="box">
-        <h3>Smart Solutions</h3>
-        <img src="https://cdn4.vectorstock.com/i/1000x1000/91/03/smart-solution-logo-vector-21669103.jpg" alt="Solutions Image" />
-        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+        <h3>Smart Watch</h3>
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=60" alt="Smart Watch" />
+        <p>Track your fitness and stay connected with our stylish and functional smart watch.</p>
+        <div class="btn-group">
+          <a href="#" class="btn buy">Buy Now</a>
+          <a href="#" class="btn more">Learn More</a>
+        </div>
       </div>
 
       <div class="box">
-        <h3>Fast Delivery</h3>
-        <img src="https://images.vexels.com/media/users/3/194697/raw/be23ece867f4e9e37ad25e59bb8544d2-fast-delivery-logo-design.jpg" alt="Delivery Image" />
-        <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam.</p>
+        <h3>Portable Speaker</h3>
+        <img src="https://images.unsplash.com/photo-1606813903323-df9db8c9b324?auto=format&fit=crop&w=800&q=60" alt="Speaker" />
+        <p>Take your music anywhere with this compact and powerful Bluetooth speaker.</p>
+        <div class="btn-group">
+          <a href="#" class="btn buy">Buy Now</a>
+          <a href="#" class="btn more">Learn More</a>
+        </div>
       </div>
     </main>
   </div>
 
   <footer>
-    Copyright © 2025
+    &copy; 2025 ShopSmart. All rights reserved.
   </footer>
 
 </body>
